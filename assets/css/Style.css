@@ -1,0 +1,836 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter";
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eff8ff;
+    padding: 0 70px;
+    position: fixed;
+    top: 0;
+    z-index: 3;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-weight: 500;
+}
+
+.nav-list li {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.login {
+    width: 135px;
+    height: 38px;
+    background-color: #025595;
+    color: #f5f5f5;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.bars {
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: none;
+}
+
+.bars .primary-color {
+    color: #025595;
+    font-size: 24px;
+}
+
+.hero {
+    max-width: 100%;
+    height: 100vh;
+    padding: 122px 0;
+    background-color: #eff8ff;
+    background-image: url("../img/modern-residential-building-transformed\ 1.png");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+}
+
+.hero h1 {
+    max-width: 549px;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 80px;
+    color: #222222;
+    margin: 70px;
+    margin-top: 70px;
+}
+
+.hero .description {
+    max-width: 423px;
+    margin: 20px 70px 50px;
+    color: #22222280;
+    line-height: 26px;
+    margin: 70px;
+}
+
+.info {
+    max-width: 868px;
+    min-height: 100px;
+    background-color: #ffffffc7;
+    backdrop-filter: blur(16px);
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 30px;
+    margin: 70px;
+    margin-top: 20px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+    
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #02559512;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card h2 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #222222;
+    margin: 0;
+}
+
+.card p {
+    color: #222222;
+    margin-top: 10px;
+
+}
+
+.details {
+    padding: 80px 100px;
+}
+
+.details h1 {
+    width: 253px;
+    height: 47px;
+}
+
+.details p {
+    color: #22222280;
+}
+
+.Apartment {
+    margin-top: 20px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: row;
+}
+
+.Search-Apartment {
+    width: 380px;
+    height: 255px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.Search-Apartment h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.Search-Apartment p {
+    max-width: 300px;
+    height: 145px;
+    font-size: 14px;
+    line-height: 22px;
+    color: #222222;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    margin: 0;
+}
+
+.Search-Apartment img {
+    width: 42px;
+    height: 40px;
+    margin-top: -10px;
+    margin-bottom: 5px;
+}
+
+.Select-Apartment {
+    width: 380px;
+    height: 255px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: #025595;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.Select-Apartment h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+}
+
+.Select-Apartment p {
+    font-size: 14px;
+    line-height: 22px;
+    color: #ffffff;
+    max-width: 300px;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    margin: 0;
+}
+
+.Select-Apartment img {
+    width: 42px;
+    height: 40px;
+    margin-top: -10px;
+    margin-bottom: 5px;
+}
+
+.Confirm-Apartment {
+    width: 380px;
+    height: 255px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.Confirm-Apartment img {
+    width: 42px;
+    height: 40px;
+    max-width: 300px;
+    margin-top: -10px
+}
+
+.Confirm-Apartment h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.Confirm-Apartment p {
+    font-size: 14px;
+    line-height: 22px;
+    color: #222222;
+    max-width: 300px;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    margin: 0;
+}
+
+.Find-Dream-home {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.Find-Dream-home img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.Find-Dream-home h2 {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 70px;
+    text-align: center;
+    margin: 0;
+    z-index: 2;
+    white-space: nowrap;
+    width: max-content;
+    max-width: 100%;
+}
+
+.Find-Dream-home p {
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 30px;
+    opacity: 0.9;
+    margin: 0 auto;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.Our-Houses {
+    max-width: 100%;
+    margin-top: 70px;
+}
+
+.Our-Houses h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.Our-Houses p {
+    color: #22222280;
+    font-size: 15px;
+
+}
+
+.Houses {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.House {
+    width: 382px;
+    height: 447px;
+    color: #222222;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+
+}
+
+.House img {
+    width: 342px;
+    height: 243px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.House .price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #025595;
+    margin-bottom: 5px;
+}
+
+.House .title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    max-width: 180px;
+}
+
+.House .location {
+    font-size: 14px;
+    font-weight: 400px;
+    color: #222222;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.House .location img {
+    width: 16px;
+    height: 16px;
+    margin-top: 20px;
+}
+
+.Deals {
+    max-width: 100%;
+    width: 100%;
+    padding: 80px 100px;
+}
+
+.info3 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 420px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.Deals h1 {
+    width: 424px;
+    height: 47px;
+    color: #111;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+
+}
+
+.Deals p {
+    width: 382px;
+    height: 26px;
+    color: #22222280;
+    font-size: 15px;
+    margin: 0;
+}
+
+.property-tabs {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.property-tabs li {
+    font-size: 18px;
+    font-weight: 400;
+    color: #222;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.property-tabs li.Residential-Property {
+    font-size: 18px;
+    font-weight: 400;
+    color: #025595;
+}
+
+.property-deals {
+
+    display: flex;
+    gap: 31px;
+    justify-content: center;
+}
+
+.property-deals .Deal {
+    position: relative;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.property-deals img {
+    width: 387.8px;
+    height: 300px;
+    object-fit: cover;
+
+    display: block;
+}
+
+.label-group {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    display: flex;
+    gap: 8px;
+}
+
+.featured {
+    background-color: #22222266;
+    color: #fff;
+    border: 1px;
+    border-color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.threeD {
+    background-color: #22222266;
+    color: #fff;
+    border: 1px;
+    border-color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer {
+    max-width: 100%;
+    background-color: #ffffff;
+    padding: 70px 100px;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo img {
+    width: 65.92px;
+    height: 50.66px;
+}
+
+.footer-logo p {
+    font-size: 16px;
+    color: #000;
+    line-height: 26px;
+    font-weight: 400;
+    max-width: 370px;
+    margin-top: 12px;
+}
+
+.footer-description {
+    font-size: 14px;
+    color: #999;
+    line-height: 24px;
+    max-width: 280px;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.footer-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    color: #222222;
+    font-size: 16px;
+    font-weight: 400px;
+    margin-bottom: 8px;
+
+
+}
+
+.footer-location h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-location p {
+    color: #222222;
+    font-size: 16px;
+    font-weight: 400px;
+    line-height: 1.6;
+}
+
+.footer-location img {
+    width: 26px;
+    height: 26px;
+    padding: 6px;
+    margin-top: 10px;
+    background-color: #025595;
+    border-radius: 40px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #E5E7EB;
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #999;
+}
+
+.footer-bottom .copyright {
+    margin: 0;
+    text-align: left;
+}
+
+.footer-bottom .footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-bottom .footer-links p {
+    margin: 0;
+    color: #007BFF;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+@media (max-width: 992px) {
+    .navbar {
+        padding: 0 30px;
+    }
+
+    .hero {
+        margin: 0 30px;
+        padding: 120px 0;
+        background-position: center right;
+    }
+
+    .hero .hero-top {
+        background-color: #EFF8FF;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        line-height: 55px;
+        margin: 0;
+    }
+
+    .info {
+        background-image: url("../img/modern-residential-building-transformed%201.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-color: #ffffffc7;
+        backdrop-filter: blur(16px);
+        border-radius: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin: 0;
+        padding: 30px;
+        display: flex;
+    }
+
+    .card {
+        background-color: #ffffffc7;
+        padding: 15px;
+        border-radius: 10px;
+        width: 100%;
+    }
+
+    .card h2 {
+        color: #222;
+    }
+
+    .card p {
+        color: #222;
+    }
+
+    .details {
+        padding-top: 40px;
+        padding: 50px 20px;
+
+    }
+
+    .Apartment {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Houses {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    .property-deals {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-list {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        background-color: #eff8ff;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .bars {
+        display: block;
+    }
+
+    .nav-list.active {
+        display: flex;
+    }
+
+    .hero {
+        background-image: url('../img/modern-residential-building-transformed\ 1.png');
+        margin: 0 20px;
+        padding: 150px 0 80px;
+        background-size: cover;
+        background-position: center;
+        background-image: none;
+        height: auto;
+        margin: 0;
+        padding-bottom: 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        line-height: 48px;
+        width: 100%;
+    }
+
+    .hero .description {
+        margin: 15px auto 40px;
+    }
+
+    .info {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .details {
+        margin-top: 64px;
+        padding-top: 0;
+    }
+
+    .Apartment {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Search-Apartment, .Select-Apartment, .Confirm-Apartment {
+        width: 100%;
+    }
+
+
+    .Find-Dream-home h2 {
+        font-size: 36px;
+        line-height: 46px;
+        width: 90%;
+    }
+
+    .Find-Dream-home p {
+        font-size: 18px;
+        line-height: 26px;
+        width: 90%;
+    }
+
+
+    .Our-Houses {
+        padding: 50px 20px;
+    }
+
+    .Houses {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .House {
+        width: 100%;
+        height: auto;
+    }
+
+    .House img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Deals {
+        padding: 50px 20px;
+    }
+
+    .property-deals {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .property-deals img {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer {
+        padding: 50px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
